@@ -1,0 +1,6 @@
+kubik_log.txt
+kubik_log.txt.old
+history.json
+last_usage.json
+__pycache__/
+*.bak
